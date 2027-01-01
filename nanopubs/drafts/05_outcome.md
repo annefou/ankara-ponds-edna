@@ -24,6 +24,10 @@
 To compare when the data are released: fish presence per pond (paper's model factor), amphibian species per pond, and
 the paper's total of 39 amphibian species (all seven countries; the Turkish subset is not given in the text).
 
+> **What the headline number was computed on** (not published): the committed file with one row per date, site or record, or `none` and why. `pixi run build-chain-draft` stops without it.
+
+<!-- sample: analysis/pond_table.tsv -->
+
 ## Field-by-field draft
 
 <!-- field: outcome -->

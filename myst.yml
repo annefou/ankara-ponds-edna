@@ -25,5 +25,9 @@ project:
     - file: notebooks/03_analysis.ipynb
     - file: notebooks/04_figures.ipynb
 site:
+  # Keep pinned, and move it together with mystmd: an unpinned theme follows the
+  # latest release, and when that drops support for the locked mystmd,
+  # `myst build` hangs instead of failing.
+  template: https://github.com/jupyter-book/myst-theme/releases/download/myst-to-react%401.4.1/book-theme.zip
   title: "Ankara ponds eDNA (prototype)"
 # Do NOT set base_url here (MyST ignores it); BASE_URL is set in .github/workflows/jupyter-book.yml.
