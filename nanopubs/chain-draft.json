@@ -4,7 +4,7 @@
   "chain_shape": "paper-rooted",
   "source": {
     "repository": "https://github.com/annefou/ankara-ponds-edna",
-    "commit": "904e2ea71561d97b63c628abcf6656851b55fa16",
+    "commit": "bbefbda0f1dd080ec22c72093dce47ae5a40fffc",
     "figure": "figures/ponds_edna_map.png"
   },
   "steps": [
